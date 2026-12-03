@@ -20,3 +20,8 @@ marketing/wetter-reel.html
 keystore.properties
 *.jks
 *.keystore
+
+# Lokale Marketing-Rohdaten & große Testbilder
+marketing/material/
+tools/input/*
+!tools/input/berge.jpg
